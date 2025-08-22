@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM</title>
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <ul>
+        <li>Alex</li>
+        <li>Joe</li>
+        <li>Anna</li>
+      </ul>
+    </main>
+    <script>
+      liCollection = document.getElementsByTagName("li");
+      for (const li of liCollection) {
+        console.log(li.innerText);
+      }
+    </script>
+  </body>
+</html>
